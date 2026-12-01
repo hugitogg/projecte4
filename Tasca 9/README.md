@@ -21,4 +21,4 @@ Pas previ: prepareu un Ubuntu Server amb 4 GB de RAM i 20 GB de disc. La màquin
 
 
 ## ACTIVITAT AQUI: 
-[enlaç](https://drive.google.com/file/d/16A6fujSA0C9xw2758vLFwEvfzCZlWZH9/view?usp=sharing)
+[enllaç](https://drive.google.com/file/d/16A6fujSA0C9xw2758vLFwEvfzCZlWZH9/view?usp=sharing)
