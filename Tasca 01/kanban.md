@@ -21,7 +21,7 @@ Estas son todas las tareas que se hicieron en este proyecto:
 | Administració avançada de servidors Linux | [Tarea 06](https://github.com/hugitogg/projecte4/tree/main/Tasca%2006) |
 | Repte RACC | [Tarea 08](https://github.com/hugitogg/projecte4/tree/main/Tasca%2008) |
 | Instal·lant un servidor de noms | [Tarea 09](https://github.com/hugitogg/projecte4/tree/main/Tasca%2009) |
-| ODS i el sector IT: el costat sostenible d’EverPia | [Tarea 10](https://github.com/underdei/projecte4_FelipeChiarello/tree/main/Tasca10) |
+| ODS i el sector IT: el costat sostenible d’EverPia | [Tarea 10](https://github.com/hugitogg/projecte4/tree/main/Tasca%2010) |
 
 ## 4. Seguimiento del Kanban
 
