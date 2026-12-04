@@ -14,13 +14,13 @@ Estas son todas las tareas que se hicieron en este proyecto:
 
 | Tarea | Enlace | 
 | - | - |
-| Gestió del projecte amb metodologia Kanban | [Tarea 01]() |
-| Git, viatjant pel temps | [Tarea 02](https://github.com/underdei/projecte4_FelipeChiarello/tree/main/Tasca02) |
-| Emmagatzematge redundant: LVM i espais d'emmagatzematge | [Tarea 04](https://github.com/underdei/projecte4_FelipeChiarello/tree/main/Tasca04) |
-| Disaster Recovery Plan: pla de còpies | [Tarea 05](https://github.com/underdei/projecte4_FelipeChiarello/tree/main/Tasca05) |
-| Administració avançada de servidors Linux | [Tarea 06](https://github.com/underdei/projecte4_FelipeChiarello/tree/main/Tasca06) |
-| Repte RACC | [Tarea 08](https://github.com/underdei/projecte4_FelipeChiarello/tree/main/Tasca08) |
-| Instal·lant un servidor de noms | [Tarea 09](https://github.com/underdei/projecte4_FelipeChiarello/tree/main/Tasca09) |
+| Gestió del projecte amb metodologia Kanban | [Tarea 01](https://github.com/hugitogg/projecte4/tree/main/Tasca%2001/Tasca01) |
+| Git, viatjant pel temps | [Tarea 02](https://github.com/hugitogg/projecte4/tree/main/Tasca%2002) |
+| Emmagatzematge redundant: LVM i espais d'emmagatzematge | [Tarea 04](https://github.com/hugitogg/projecte4/tree/main/Tasca%2004) |
+| Disaster Recovery Plan: pla de còpies | [Tarea 05](https://github.com/hugitogg/projecte4/tree/main/Tasca%2005) |
+| Administració avançada de servidors Linux | [Tarea 06](https://github.com/hugitogg/projecte4/tree/main/Tasca%2006) |
+| Repte RACC | [Tarea 08](https://github.com/hugitogg/projecte4/tree/main/Tasca%2008) |
+| Instal·lant un servidor de noms | [Tarea 09](https://github.com/hugitogg/projecte4/tree/main/Tasca%2009) |
 | ODS i el sector IT: el costat sostenible d’EverPia | [Tarea 10](https://github.com/underdei/projecte4_FelipeChiarello/tree/main/Tasca10) |
 
 ## 4. Seguimiento del Kanban
