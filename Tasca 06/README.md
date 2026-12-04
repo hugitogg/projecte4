@@ -35,3 +35,8 @@ Treball en equip
 Resolució de problemes
 Responsabilitat
 Relació interpersonal
+
+
+
+LINK PART 2 EN EQUIP:
+https://canva.link/l651e6iswu54npk
